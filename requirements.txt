@@ -1,0 +1,8 @@
+python-telegram-bot
+yfinance
+pandas
+ta
+feedparser
+requests
+beautifulsoup4
+lxml
